@@ -1,0 +1,9 @@
+# Dependensi tambahan di luar requirements SEA-RAFT (Colab sudah memiliki torch, opencv, scipy, matplotlib)
+einops
+huggingface_hub
+h5py
+tensorboard
+scipy
+matplotlib
+opencv-python
+pytest
